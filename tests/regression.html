@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Running regression checks</title></head>
+<body>
+<h1>Browser regression checks</h1>
+<p>Run via a local static server. The result appears below.</p>
+<pre id="result">Running…</pre>
+<iframe id="site" title="Guide under test" style="width:1440px;height:800px;border:1px solid"></iframe>
+<script>
+const frame = document.querySelector("#site");
+const result = document.querySelector("#result");
+const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+frame.onload = async () => {
+  const checks = {};
+  try {
+    const d = frame.contentDocument, w = frame.contentWindow;
+    const bikes = w.eval("bikes");
+    const rows = () => [...d.querySelectorAll(".bike-row")];
+    const setSelect = (selector, value) => {
+      const select = d.querySelector(selector);
+      select.value = value;
+      select.dispatchEvent(new w.Event("change", { bubbles: true }));
+    };
+    const reset = () => d.querySelector("#reset-filters").click();
+    const countClass = value => bikes.filter(bike => bike.licence === value).length;
+    checks.initial = bikes.length === 71 && rows().length === bikes.length;
+    if (w.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      checks.reducedMotionDefault = d.querySelector("#section-motion-toggle").getAttribute("aria-pressed") === "false";
+    }
+    checks.classCounts = countClass("2B") === 36 && countClass("2A") === 35;
+    checks.classification = bikes.every(bike => {
+      const cc = parseInt(bike.cc, 10);
+      return bike.licence === "2B" ? cc > 0 && cc <= 200 : bike.licence === "2A" && cc > 200 && cc <= 400;
+    });
+    checks.options = bikes.every(bike =>
+      [...d.querySelector("#brand-filter").options].some(option => option.value === bike.brand) &&
+      [...d.querySelector("#type-filter").options].some(option => option.value === bike.type));
+
+    d.querySelector('[data-class="2A"]').click();
+    setSelect("#brand-filter", "Zontes");
+    setSelect("#type-filter", "Scooter");
+    checks.combinedFilters = rows().length === 4 && rows().every(row => row.textContent.includes("ZONTES"));
+    d.querySelector('[data-class="2B"]').click();
+    checks.classFilter = rows().length === 1 && rows()[0].textContent.includes("175V");
+    setSelect("#type-filter", "Adventure");
+    checks.emptyState = rows().length === 0 && !d.querySelector("#empty-state").hidden;
+    reset();
+    checks.reset = rows().length === bikes.length && d.querySelector('[data-class="all"]').getAttribute("aria-pressed") === "true";
+    checks.resetFocus = d.activeElement === d.querySelector('[data-class="all"]');
+
+    const markdown = await (await fetch("../BIKES.md")).text();
+    checks.markdownCount = markdown.split("\n").filter(line => line.startsWith("| <img ")).length === bikes.length;
+    checks.markdownDetails = bikes.every(bike => {
+      const section = markdown.split(`## Class ${bike.licence}`)[1].split("## ")[0];
+      const row = section.split("\n").find(line => line.includes(`(${bike.link})`));
+      return row && row.includes(`assets/${bike.image || "photo-placeholder.svg"}`) &&
+        row.includes(`| ${bike.brand} [`) && row.includes(`| ${bike.type} | ${bike.cc} |`);
+    });
+    const cub = bikes.find(bike => bike.model === "Super Cub C70");
+    checks.olderBikeNotice = cub && /2028/.test(cub.description) &&
+      /pre-July 2003/i.test(cub.description) && /2028/.test(markdown) &&
+      d.querySelector(".list-disclaimer:last-child").textContent.includes("30 June 2028");
+    checks.credits = d.querySelectorAll("#photo-credits li").length === bikes.filter(bike => bike.image).length &&
+      bikes.filter(bike => bike.image).every(bike => bike.source && bike.author && bike.licenceUrl && bike.licenceName) &&
+      [...d.querySelectorAll("#photo-credits li")].every(item => !item.textContent.includes("undefined"));
+    checks.placeholders = d.querySelectorAll('.bike-photo img[src$="photo-placeholder.svg"]').length === bikes.filter(bike => !bike.image).length &&
+      [...d.querySelectorAll('.bike-photo img[src$="photo-placeholder.svg"]')].every(image => image.alt.startsWith("Photo unavailable for "));
+    checks.images = (await Promise.all([...new Set(bikes.map(bike => bike.image || "photo-placeholder.svg"))].map(name =>
+      new Promise(resolve => {
+        const image = new Image();
+        image.onload = () => resolve(image.naturalWidth > 0);
+        image.onerror = () => resolve(false);
+        image.src = `../assets/${name}`;
+      })))).every(Boolean);
+
+    d.documentElement.dataset.theme = "light";
+    d.querySelector("#theme-toggle").click();
+    checks.darkTheme = d.documentElement.dataset.theme === "dark" && d.querySelector("#theme-toggle").getAttribute("aria-pressed") === "true";
+    d.querySelector("#theme-toggle").click();
+    checks.lightTheme = d.documentElement.dataset.theme === "light";
+    const destinations = ["https://github.com/MingFei2001", "https://www.linkedin.com/in/mingfei-tham/", "https://mingfei2001.github.io/"];
+    checks.socialLinks = [...d.querySelectorAll(".social-links")].length === 2 &&
+      [...d.querySelectorAll(".social-links")].every(group => {
+        const links = [...group.querySelectorAll("a")];
+        return links.length === 3 && links.every((link, index) => link.getAttribute("aria-label") && link.href === destinations[index]);
+      });
+    const keyboardLink = d.querySelector(".site-header .social-links a");
+    keyboardLink.focus();
+    checks.keyboardFocus = d.activeElement === keyboardLink;
+    checks.journeyOrder = d.querySelector("#licences").nextElementSibling.id === "journey" &&
+      d.querySelector("#journey").nextElementSibling.id === "buying";
+    d.querySelector('.page-nav [href="#journey"]').click();
+    await wait(900);
+    checks.journeyAnchor = w.location.hash === "#journey" && Math.abs(d.querySelector("#journey").getBoundingClientRect().top) < 190;
+    w.dispatchEvent(new w.Event("scroll"));
+    checks.journeyNav = d.querySelector('.page-nav [href="#journey"]').getAttribute("aria-current") === "location";
+
+    checks.responsive = true;
+    checks.navigationVisible = true;
+    checks.headerLinksVisible = true;
+    for (const width of [320, 390, 768, 1024, 1440]) {
+      frame.style.width = `${width}px`;
+      await wait(100);
+      checks.responsive &&= d.documentElement.scrollWidth <= w.innerWidth + 1;
+      checks.navigationVisible &&= [...d.querySelectorAll(".page-nav a")].every(link => {
+        const rect = link.getBoundingClientRect();
+        const label = link.querySelector(".page-nav-label");
+        return rect.left >= 0 && rect.right <= w.innerWidth && rect.width > 0 &&
+          (width > 900 || label.scrollWidth <= link.clientWidth + 1);
+      });
+      checks.headerLinksVisible &&= [...d.querySelectorAll(".site-header .social-links a")].every(link => {
+        const rect = link.getBoundingClientRect();
+        return rect.left >= 0 && rect.right <= w.innerWidth && rect.width >= 38 && rect.height >= 40;
+      });
+    }
+
+    frame.style.width = "1440px";
+    await wait(100);
+    if (d.querySelector("#section-scroll-toggle").getAttribute("aria-pressed") !== "true") d.querySelector("#section-scroll-toggle").click();
+    if (d.querySelector("#section-motion-toggle").getAttribute("aria-pressed") === "true") d.querySelector("#section-motion-toggle").click();
+    w.scrollTo({ top: d.querySelector("#journey").offsetTop, behavior: "instant" });
+    await wait(100);
+    const wheel = new w.WheelEvent("wheel", { deltaY: 100, bubbles: true, cancelable: true });
+    d.querySelector("#journey").dispatchEvent(wheel);
+    await wait(100);
+    checks.sectionScroll = wheel.defaultPrevented && w.scrollY > d.querySelector("#journey").offsetTop;
+    w.scrollTo({ top: d.querySelector("#bikes").offsetTop + 100, behavior: "instant" });
+    await wait(300);
+    const listWheel = new w.WheelEvent("wheel", { deltaY: 100, bubbles: true, cancelable: true });
+    d.querySelector("#bike-list").dispatchEvent(listWheel);
+    checks.listScrollIsOrdinary = !listWheel.defaultPrevented;
+    result.textContent = JSON.stringify(checks, null, 2);
+    document.title = Object.values(checks).every(Boolean) ? "PASS" : "FAIL";
+  } catch (error) {
+    result.textContent = `${JSON.stringify(checks, null, 2)}\n${error.stack}`;
+    document.title = "ERROR";
+  }
+};
+try { localStorage.removeItem("moto-scroll-animation"); } catch (_) {}
+frame.src = "../index.html";
+</script>
+</body>
+</html>

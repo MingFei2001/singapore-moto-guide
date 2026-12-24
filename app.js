@@ -360,6 +360,106 @@ const bikes = [
     source: "https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_400.JPG", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/", licenceName: "CC BY-SA 3.0",
     description: "A large automatic scooter for comfort and weather protection. Used choice can be limited; confirm registered capacity. Photo shows an older Burgman 400.",
     best: "Comfort-focused longer commutes.", link: "https://sgbikemart.com.sg/motorcycles/Suzuki/suzuki-burgman-400-abs/"
+  },
+  {
+    brand: "Honda", model: "Super Cub C70", licence: "2B", cc: "72 cc", type: "Underbone",
+    image: "honda-c70.jpg", imageAlt: "1980 Honda C70 in the United States",
+    photo: "1980 Honda C70.jpg", author: "Zach Klein",
+    source: "https://commons.wikimedia.org/wiki/File:1980_Honda_C70.jpg", licenceUrl: "https://creativecommons.org/licenses/by/2.0/", licenceName: "CC BY 2.0",
+    description: "The original Cub character in an older, used-only package. Check each bike's registration and scheme: pre-July 2003 motorcycles generally face a 2028 phase-out unless exempt; Classic and Vintage schemes have restrictions. See the older-bike note below.",
+    best: "A little piece of riding history.", link: "https://sgbikemart.com.sg/listing/usedbike/model/honda-c70/"
+  },
+  {
+    brand: "Honda", model: "CB190X Tourism", licence: "2B", cc: "184 cc", type: "Adventure",
+    description: "An upright, adventure-styled small bike to look for used. Check its history, mileage and parts support before committing.",
+    best: "Everyday rides with touring style.", link: "https://sgbikemart.com.sg/listing/usedbike/honda-honda-cb190x-tourism/43280/"
+  },
+  {
+    brand: "Zontes", model: "G200", licence: "2B", cc: "200 cc", type: "Retro",
+    description: "A modern roadster with a round headlight and classic-inspired lines. Check local availability and servicing support.",
+    best: "Retro looks with a modern twist.", link: "https://zontessg.com/model/g200/"
+  },
+  {
+    brand: "Zontes", model: "GK200", licence: "2B", cc: "200 cc", type: "Retro",
+    description: "A scrambler-styled alternative to the G200. Sit on both and see which shape feels more natural.",
+    best: "A distinctive city ride.", link: "https://zontessg.com/model/gk200/"
+  },
+  {
+    brand: "Zontes", model: "175V", licence: "2B", cc: "169 cc", type: "Scooter",
+    description: "A sporty-looking automatic scooter for daily trips. Check local prices, support and available variants.",
+    best: "An alternative automatic commuter.", link: "https://zontessg.com/model/175v/"
+  },
+  {
+    brand: "CFMOTO", model: "150SC", licence: "2B", cc: "149 cc", type: "Scooter",
+    description: "A city scooter with a sharp modern look. Compare the actual local specification and dealer support with familiar alternatives.",
+    best: "Easy automatic commuting.", link: "https://sgbikemart.com.sg/motorcycles/cfmoto/150sc/"
+  },
+  {
+    brand: "Benelli", model: "RFS150i", licence: "2B", cc: "149 cc", type: "Underbone",
+    description: "A sporty manual underbone worth comparing with your Sniper. Local listings may be scarce; check parts and condition.",
+    best: "A different take on the underbone.", link: "https://sgbikemart.com.sg/motorcycles/benelli/rfs150i/"
+  },
+  {
+    brand: "Benelli", model: "TNT135", licence: "2B", cc: "134 cc", type: "Street",
+    description: "A compact, playful small-wheeled bike. Check your fit in person and ask about local parts availability.",
+    best: "Short rides with character.", link: "https://sgbikemart.com.sg/motorcycles/Benelli/Benelli%20TNT135/"
+  },
+  {
+    brand: "Bajaj", model: "Pulsar NS200", licence: "2B", cc: "200 cc", type: "Street",
+    description: "An upright street bike and an alternative used commuter. Check the exact bike's servicing history and parts support.",
+    best: "A practical manual street bike.", link: "https://sgbikemart.com.sg/listing/newbikes/model/bajaj-pulsar-ns200/"
+  },
+  {
+    brand: "Zontes", model: "368G", licence: "2A", cc: "368 cc", type: "Scooter",
+    image: "zontes-368g.jpg", imageAlt: "2024 Zontes 368G displayed in Thailand",
+    photo: "2024 Zontes 368G.jpg", author: "Chanokchon",
+    source: "https://commons.wikimedia.org/wiki/File:2024_Zontes_368G.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A larger scooter with adventure-inspired styling. The photo shows a Thai-market example; check local trim and support.",
+    best: "Scooter comfort with a rugged look.", link: "https://zontessg.com/model/368g/"
+  },
+  {
+    brand: "Zontes", model: "368K", licence: "2A", cc: "368 cc", type: "Scooter",
+    image: "zontes-368k.jpg", imageAlt: "2025 Zontes 368K in Thailand",
+    photo: "2025 Zontes 368K.jpg", author: "Chanokchon",
+    source: "https://commons.wikimedia.org/wiki/File:2025_Zontes_368K.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A comfort-minded 368 scooter with a substantial presence. Photo shows a Thai-market example; check local trim and availability.",
+    best: "A roomier automatic ride.", link: "https://zontessg.com/model/368k/"
+  },
+  {
+    brand: "Zontes", model: "368D", licence: "2A", cc: "368 cc", type: "Scooter",
+    image: "zontes-368d.jpg", imageAlt: "2025 Zontes 368D in Thailand",
+    photo: "2025 Zontes 368D.jpg", author: "Chanokchon",
+    source: "https://commons.wikimedia.org/wiki/File:2025_Zontes_368D.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A city-minded member of the 368 family. The photo is from Thailand; compare local specifications and fit in person.",
+    best: "An automatic step up for town.", link: "https://zontessg.com/model/368d/"
+  },
+  {
+    brand: "Zontes", model: "368E", licence: "2A", cc: "368 cc", type: "Scooter",
+    image: "zontes-368e.jpg", imageAlt: "2026 Zontes 368E ETC, an overseas variant",
+    photo: "2026 Zontes 368E ETC.jpg", author: "Chanokchon",
+    source: "https://commons.wikimedia.org/wiki/File:2026_Zontes_368E_ETC.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A feature-minded 368 scooter for everyday comfort. The photo shows an overseas ETC variant; check local equipment.",
+    best: "Comfort and automatic convenience.", link: "https://zontessg.com/model/368e/"
+  },
+  {
+    brand: "CFMOTO", model: "250NK", licence: "2A", cc: "249 cc", type: "Street",
+    description: "An upright street bike for a modest step beyond 2B. Local choice may be limited; check parts and dealer support.",
+    best: "A manageable street-bike upgrade.", link: "https://sgbikemart.com.sg/motorcycles/cfmoto/250nk/"
+  },
+  {
+    brand: "CFMOTO", model: "250SR", licence: "2A", cc: "249 cc", type: "Sport",
+    description: "Sport-bike styling in a smaller 2A package. Check local availability, riding position and the exact variant.",
+    best: "A sporty-looking first 2A.", link: "https://sgbikemart.com.sg/motorcycles/cfmoto/250sr/"
+  },
+  {
+    brand: "Benelli", model: "TRK 251", licence: "2A", cc: "249 cc", type: "Adventure",
+    description: "A touring-styled smaller bike with an upright stance. Local listings can be scarce, so check seat fit and support.",
+    best: "Relaxed adventure styling.", link: "https://sgbikemart.com.sg/motorcycles/benelli/trk-251/"
+  },
+  {
+    brand: "Bajaj", model: "Dominar 400", licence: "2A", cc: "373 cc", type: "Street",
+    description: "A substantial street bike to consider used. Check the individual bike's history, condition and parts support.",
+    best: "A different kind of everyday 2A.", link: "https://sgbikemart.com.sg/listing/usedbike/bajaj-bajaj-dominar-400/38201/"
   }
 ];
 
@@ -532,6 +632,7 @@ window.addEventListener("wheel", event => {
     { top: 0, content: document.querySelector(".hero") },
     ...[
       ["#licences", ".licence-footnote"],
+      ["#journey", ".journey-sources"],
       ["#buying", ".editorial-layout"],
       ["#best-part", ".closing-banner"],
       ["#bikes", null]
