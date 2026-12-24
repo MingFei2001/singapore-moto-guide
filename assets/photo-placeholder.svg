@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#263b44"/>
+  <path d="M75 354h490M116 112h408" stroke="#718992" stroke-width="2"/>
+  <circle cx="221" cy="275" r="52" fill="none" stroke="#b3c5c8" stroke-width="8"/>
+  <circle cx="430" cy="275" r="52" fill="none" stroke="#b3c5c8" stroke-width="8"/>
+  <path d="M221 275l72-84h76l61 84M269 217h-45m69-26-21-26h-33m129 26 15-37h35m-75 121h-85l-37-58" fill="none" stroke="#b3c5c8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="406" fill="#eaf0ef" font-family="Arial, sans-serif" font-size="24" font-weight="bold" letter-spacing="3" text-anchor="middle">PHOTO NOT AVAILABLE</text>
+</svg>

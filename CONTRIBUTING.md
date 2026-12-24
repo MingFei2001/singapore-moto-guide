@@ -13,7 +13,7 @@ For licence or training information, prefer current official sources such as the
 1. Fork the repository and create a branch for your change.
 2. Edit the site and keep the writing clear and approachable.
 3. If adding a bike, update the `bikes` array in `app.js` and the shortlist in `BIKES.md`. Ensure its brand and type are available in the filters in `index.html`, and update any visible shortlist totals when appropriate.
-4. Use an appropriately licensed image. Save it in `assets/` and include the original source, creator and licence details in its bike record. Preserve existing attributions.
+4. If an appropriately licensed photo is available, save it in `assets/` and include the original source, creator and licence details in its bike record. Note any related model or market shown. Otherwise omit the image fields so the site uses its labelled placeholder, and use `assets/photo-placeholder.svg` with descriptive alt text in `BIKES.md`. Preserve existing attributions.
 5. Open the site and test the affected features on desktop and a smaller screen.
 6. Open a pull request describing the change, sources and checks performed. Include screenshots for visual changes.
 
