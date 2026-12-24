@@ -70,6 +70,41 @@ const bikes = [
     best: "Sport-bike style without a big jump in size.", link: "https://sgbikemart.com.sg/listing/usedbike/honda-honda-cbr150r/32373/"
   },
   {
+    brand: "Yamaha", model: "Sniper T150", licence: "2B", cc: "150 cc", type: "Underbone",
+    image: "sniper.jpg", photo: "Yamaha Jupiter MX King 150 - Jakarta Fair 2016 - June 21 2016.jpg", author: "Wilzz99",
+    source: "https://commons.wikimedia.org/wiki/File:Yamaha_Jupiter_MX_King_150_-_Jakarta_Fair_2016_-_June_21_2016.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "The familiar starting point: a sporty manual underbone that's easy to live with. The photo shows its Indonesian-market sibling.",
+    best: "Everyday riding with a bit of character.", link: "https://www.hlcorp.com.sg/motorcycles/products_overview.asp?cat=3&id=147"
+  },
+  {
+    brand: "Honda", model: "Vario 160", licence: "2B", cc: "157 cc", type: "Scooter",
+    image: "vario.jpg", photo: "2022 Honda Vario 160 ABS (20221105).jpg", author: "オーバードライブ83",
+    source: "https://commons.wikimedia.org/wiki/File:2022_Honda_Vario_160_ABS_(20221105).jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A compact, practical automatic for everyday trips. A useful comparison if the larger ADV or PCX feels like more scooter than you need.",
+    best: "Easy commutes and quick errands.", link: "https://sgbikemart.com.sg/motorcycles/Honda/honda-vario-160/"
+  },
+  {
+    brand: "Suzuki", model: "GSX-R150", licence: "2B", cc: "147 cc", type: "Sport",
+    image: "gsxr150.jpg", photo: "2022 Suzuki GSX-R150 Mandalika Limited Edition.jpg", author: "Haysnawri10",
+    source: "https://commons.wikimedia.org/wiki/File:2022_Suzuki_GSX-R150_Mandalika_Limited_Edition.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A light, sharp-looking small sport bike and a different flavour from the R15. Check used examples carefully for modifications and servicing.",
+    best: "Sport-bike looks in a manageable package.", link: "https://sgbikemart.com.sg/listing/usedbike/model/suzuki-gsx-r150/"
+  },
+  {
+    brand: "Honda", model: "CB150R ExMotion", licence: "2B", cc: "149 cc", type: "Retro",
+    image: "cb150r.jpg", photo: "2023 Honda CB150R ABS.jpg", author: "Chanokchon",
+    source: "https://commons.wikimedia.org/wiki/File:2023_Honda_CB150R_ABS.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A compact roadster with retro-inspired styling. Local used examples are worth a look; confirm the exact year and variant.",
+    best: "An upright ride with a little old-school style.", link: "https://sgbikemart.com.sg/listing/newbikes/listing/model/honda-cb150r-exmotion/"
+  },
+  {
+    brand: "Honda", model: "RS150R", licence: "2B", cc: "149 cc", type: "Underbone",
+    image: "rs150r.jpg", photo: "2018 Honda Supra GTR 150 (20191219).jpg", author: "オーバードライブ83",
+    source: "https://commons.wikimedia.org/wiki/File:2018_Honda_Supra_GTR_150_(20191219).jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "Honda's sporty manual underbone is a natural alternative to the Sniper. The photo shows a related Indonesian-market Supra GTR.",
+    best: "A familiar underbone feel with a different badge.", link: "https://sgbikemart.com.sg/listing/usedbike/model/honda-rs150r/"
+  },
+  {
     brand: "Yamaha", model: "YZF-R3", licence: "2A", cc: "321 cc", type: "Sport",
     image: "r3.jpg", photo: "2015 Yamaha YZF-R3 right.JPG", author: "Dennis Bratland",
     source: "https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R3_right.JPG", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
@@ -122,7 +157,7 @@ const bikes = [
     brand: "KTM", model: "390 Duke (373 cc)", licence: "2A", cc: "373 cc", type: "Street",
     image: "duke390.jpg", photo: "2015 KTM 390 Duke left.JPG", author: "Dennis Bratland",
     source: "https://commons.wikimedia.org/wiki/File:2015_KTM_390_Duke_left.JPG", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
-    description: "An energetic older-generation Duke with sharp street-bike personality. Check the exact year: newer 390s may exceed 400 cc.",
+    description: "An energetic older-generation Duke with sharp street-bike personality. Later 390 Dukes include a 399 cc version; check the exact bike.",
     best: "A lively used-bike upgrade.", link: "https://motovaultsg.com/2026/12/21/best-used-class-2a-bikes-singapore/"
   },
   {
@@ -138,6 +173,41 @@ const bikes = [
     source: "https://commons.wikimedia.org/wiki/File:2022Classic350.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "A relaxed roadster with old-school looks and a wonderfully unhurried vibe. Check the year, as older versions differ.",
     best: "Taking the scenic way home.", link: "https://sgbikemart.com.sg/listing/usedbike/model/royal-enfield-classic-350/"
+  },
+  {
+    brand: "Honda", model: "Forza 350", licence: "2A", cc: "330 cc", type: "Scooter",
+    image: "forza350.jpg", photo: "2020 Honda Forza 350.jpg", author: "Chanokchon",
+    source: "https://commons.wikimedia.org/wiki/File:2020_Honda_Forza_350.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A roomy, comfortable scooter with wind protection and useful storage. Think of it as a relaxed upgrade for longer commutes.",
+    best: "Comfort-first daily riding.", link: "https://www.boonsiewhonda.com.sg/Models/forza-350"
+  },
+  {
+    brand: "Honda", model: "CB400X", licence: "2A", cc: "399 cc", type: "Adventure",
+    image: "cb400x.jpg", photo: "HONDA 400X 2013.jpg", author: "ウェルワィ",
+    source: "https://commons.wikimedia.org/wiki/File:HONDA_400X_2013.jpg", licenceUrl: "https://creativecommons.org/licenses/by/3.0/", licenceName: "CC BY 3.0",
+    description: "An upright, adventure-styled all-rounder that suits everyday roads and longer trips. Look for used local examples and check their history.",
+    best: "Commuting with weekend trips in mind.", link: "https://sgbikemart.com.sg/listing/usedbike/model/motorcycle-for-sale/class/class-2a/?page=15"
+  },
+  {
+    brand: "Honda", model: "CB300R", licence: "2A", cc: "286 cc", type: "Retro",
+    image: "cb300r.jpg", photo: "Honda CB300R - Mondial de l'Automobile de Paris 2018 - 001.jpg", author: "Thesupermat",
+    source: "https://commons.wikimedia.org/wiki/File:Honda_CB300R_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A compact, light-feeling roadster with a modern-retro look. Local listings can be scarce, so check what's actually available.",
+    best: "An uncomplicated, upright first 2A ride.", link: "https://sgbikemart.com.sg/motorcycles/Honda/honda-cb300r/"
+  },
+  {
+    brand: "Kawasaki", model: "Versys-X 300", licence: "2A", cc: "296 cc", type: "Adventure",
+    image: "versys300.jpg", photo: "Kawasaki Versys-X 300.jpg", author: "Sgroey",
+    source: "https://commons.wikimedia.org/wiki/File:Kawasaki_Versys-X_300.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A taller, touring-minded small twin for riders who like an upright position. Used bikes are worth checking for seat fit and condition.",
+    best: "Leisurely longer rides and carrying luggage.", link: "https://sgbikemart.com.sg/listing/usedbike/kawasaki-kawasaki-versys-x-300/24999/"
+  },
+  {
+    brand: "KTM", model: "RC390 (373 cc)", licence: "2A", cc: "373 cc", type: "Sport",
+    image: "rc390.jpg", photo: "2015 KTM RC390 right.JPG", author: "Dennis Bratland",
+    source: "https://commons.wikimedia.org/wiki/File:2015_KTM_RC390_right.JPG", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
+    description: "A focused small sport bike with a more committed riding position. Look for the 373 cc version and check the specific model year.",
+    best: "Sporty weekend rides.", link: "https://sgbikemart.com.sg/motorcycles/KTM/ktm-rc390/"
   }
 ];
 

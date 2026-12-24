@@ -4,12 +4,14 @@
 
 From a familiar underbone to a first bigger bike, The Next Ride makes exploring your options feel less like reading a spec sheet and more like talking bikes with a friend.
 
-> **Work in progress:** The shortlist currently features 20 motorcycles and is not an exhaustive catalogue. GitHub Pages has not been enabled yet.
+> **Work in progress:** The shortlist currently features 30 motorcycles and is not an exhaustive catalogue. GitHub Pages has not been enabled yet.
+
+**[Explore the motorcycle shortlist](BIKES.md)** — browse the same Class 2B and 2A bikes directly on GitHub.
 
 ## What you'll find
 
 - An approachable introduction to Singapore's motorcycle licence classes and buying considerations.
-- A shortlist of 10 Class 2B and 10 Class 2A bikes, filterable by licence, style and brand.
+- A shortlist of 15 Class 2B and 15 Class 2A bikes, filterable by licence, style and brand.
 - Light and dark themes, responsive layouts, and on-page navigation.
 - Optional animated, section-aware scrolling on desktop, with reduced-motion support and ordinary scrolling on smaller screens.
 - Photo credits and links to the original sources.
@@ -33,19 +35,12 @@ Then visit `http://localhost:8000`. JavaScript must be enabled to display and fi
 | `index.html` | Article, navigation, filters and source links |
 | `styles.css` | Themes, layout and responsive styles |
 | `app.js` | Bike data, filtering and interactive controls |
+| `BIKES.md` | The motorcycle shortlist in a GitHub-friendly format |
 | `assets/` | Locally stored motorcycle photographs |
-| `scripts/check-site.ps1` | Lightweight checks for local file references |
-| `.github/` | Contribution templates and automated checks |
 
 ## Checking changes
 
-Run the local file-reference checks with PowerShell:
-
-```powershell
-pwsh -NoProfile -File .\scripts\check-site.ps1
-```
-
-If Node.js is installed, also run `node --check app.js`. GitHub Actions runs both checks on pushes and pull requests. These checks do not replace viewing the site and testing interactions in a browser.
+Open the site in a browser and test any changed features, including at a smaller screen size.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose a bike or contribute a change.
 
