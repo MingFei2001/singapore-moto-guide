@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f4f3">
+  <meta name="description" content="A friendly guide to Singapore's Class 2B and 2A motorcycles, from the Yamaha Sniper to your next ride.">
+  <title>The Next Ride — Singapore's 2B & 2A motorcycle guide</title>
+  <script>
+    try { if (localStorage.getItem("moto-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (_) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#bikes">Skip to bike list</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="logo" href="#top" aria-label="The Next Ride home"><span class="logo-mark">↗</span><span>THE NEXT<br>RIDE<span class="logo-dot">.</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#licences">The licence lowdown</a>
+        <a href="#buying">Before you buy</a>
+        <a href="#bikes">Explore bikes</a>
+      </nav>
+      <div class="header-actions"><button class="section-scroll-toggle" id="section-scroll-toggle" type="button" aria-pressed="true" aria-label="Section scrolling is on; turn off">Section scroll: on</button><button class="section-motion-toggle" id="section-motion-toggle" type="button" aria-pressed="false">Motion: off</button><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">◐</span><span class="theme-text">Dark mode</span></button><a class="header-cta" href="#bikes">Find your ride <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </header>
+
+  <nav class="page-nav" aria-label="On this page">
+    <span class="page-nav-title">JUMP TO</span>
+    <a href="#top" data-section="top" class="current" aria-current="location"><span class="page-nav-number">01</span><span class="page-nav-label">Start</span></a>
+    <a href="#licences" data-section="licences"><span class="page-nav-number">02</span><span class="page-nav-label">Licences</span></a>
+    <a href="#buying" data-section="buying"><span class="page-nav-number">03</span><span class="page-nav-label">Buying</span></a>
+    <a href="#best-part" data-section="best-part"><span class="page-nav-number">04</span><span class="page-nav-label">Best part</span></a>
+    <a href="#bikes" data-section="bikes"><span class="page-nav-number">05</span><span class="page-nav-label">Bikes</span></a>
+    <a href="#sources" data-section="sources"><span class="page-nav-number">06</span><span class="page-nav-label">Sources</span></a>
+  </nav>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> A SINGAPORE RIDER'S FIELD GUIDE <span class="eyebrow-line"></span> 01 / 2026</div>
+        <h1 id="hero-title">Good rides<br>are <em>ahead.</em></h1>
+        <p class="hero-intro">From your trusty Sniper to whatever comes next. A no-nonsense guide to the bikes worth knowing in Singapore.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#bikes">Explore the bikes <span aria-hidden="true">↗</span></a><a class="text-link" href="#licences">First, the basics <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-note"><span class="note-icon">✳</span><span>MADE FOR THE EVERYDAY RIDER<br><strong>Not just the spec-sheet reader.</strong></span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/r3.jpg" alt="Yamaha YZF-R3 sport bike on display">
+        <div class="hero-image-shade"></div>
+        <span class="hero-vertical">THE JOY IS IN THE JOURNEY / SG</span>
+        <div class="hero-image-label"><span>THE NEXT CHAPTER</span><strong>More roads.<br>More stories.</strong></div>
+        <div class="hero-index"><span>01 — 02</span><span>THE RIDER'S EDIT</span></div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>RIDE YOUR<br>OWN WAY</span><b>↗</b></div>
+    </section>
+
+    <div class="ticker"><div class="ticker-track" aria-hidden="true"><div class="ticker-group">LESS SCROLLING, MORE RIDING <span>✳</span> YOUR NEXT CHAPTER STARTS HERE <span>✳</span> MADE FOR SINGAPORE ROADS <span>✳</span></div><div class="ticker-group">LESS SCROLLING, MORE RIDING <span>✳</span> YOUR NEXT CHAPTER STARTS HERE <span>✳</span> MADE FOR SINGAPORE ROADS <span>✳</span></div></div><button id="ticker-toggle" type="button" aria-pressed="false" aria-label="Pause moving banner">Pause <span aria-hidden="true">Ⅱ</span></button></div>
+
+    <section class="intro-section wrap" id="licences">
+      <div class="section-kicker"><span>01 / THE LOWDOWN</span><span class="kicker-line"></span></div>
+      <div class="intro-layout">
+        <div><h2>First things<br>first<span class="orange">.</span></h2><p class="lead">Two classes. A whole lot of possibilities.</p></div>
+        <div class="intro-copy"><p>If you’re already riding a Sniper T150, you know the magic of a light, easy bike. Class 2A opens up more choices when you’re ready—but a great ride doesn’t have to be a bigger one.</p><p>Here’s the simple version of Singapore’s licence ladder. Electric motorcycles are classified by power instead of engine capacity.</p><a class="inline-link" href="https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Singapore-Driving-Licence" target="_blank" rel="noopener noreferrer">Check the official SPF rules <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="licence-cards">
+        <article class="licence-card"><div class="card-top"><span>THE STARTING LINE</span><span>01 ↗</span></div><div class="licence-card-main"><div><h3>Class 2B</h3><p>Your current playground. Light bikes, easy commutes and plenty of personality.</p></div><div class="capacity">≤ 200<span>cc</span></div></div><div class="card-bottom">ELECTRIC: UP TO 15 kW <span>↗</span></div></article>
+        <article class="licence-card dark-card"><div class="card-top"><span>THE NEXT CHAPTER</span><span>02 ↗</span></div><div class="licence-card-main"><div><h3>Class 2A</h3><p>More room to explore, from relaxed retros to sporty twins.</p></div><div class="capacity">201–400<span>cc</span></div></div><div class="card-bottom">ELECTRIC: ABOVE 15 TO 25 kW <span>↗</span></div></article>
+      </div>
+      <p class="licence-footnote"><span>GOOD TO KNOW</span> A 2A upgrade doesn't mean giving up your 2B bikes. BBDC lists at least one year holding a Singapore Class 2B qualified licence for its 2A course. Training-centre enrolment rules can differ; check with your centre. <a href="https://info.bbdc.sg/course/class-2a-riding-course/" target="_blank" rel="noopener noreferrer">BBDC course details ↗</a></p>
+    </section>
+
+    <section class="editorial wrap" id="buying">
+      <div class="section-kicker"><span>02 / THE REAL TALK</span><span class="kicker-line"></span></div>
+      <div class="editorial-layout">
+        <div><h2>The right bike is<br>the one <em>you ride.</em></h2><p class="editorial-lead">Bigger isn’t automatically better. The best upgrade is the one that fits your life, not just your licence.</p></div>
+        <div class="advice-list">
+          <article><span>01</span><div><h3>Start with your everyday.</h3><p>Mostly zipping through town? A nimble street bike or scooter makes sense. Want weekend rides and sport-bike looks? An R3 or Ninja might make you smile.</p></div></article>
+          <article><span>02</span><div><h3>Look past the sticker price.</h3><p>Ask for the full on-the-road price, including Category D COE, insurance, registration and fees. For used bikes, check remaining COE, service history and any loan terms.</p></div></article>
+          <article><span>03</span><div><h3>Go sit on a few.</h3><p>Seat height, weight and riding position matter more in real life than on a spec sheet. Ask about a test ride, and budget for proper riding gear too.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="closing-section wrap" id="best-part" aria-labelledby="best-part-title">
+      <div class="closing-banner"><div><span>THE BEST PART?</span><h2 id="best-part-title">There's no wrong<br>road to <em>your next ride.</em></h2><p>Take your time. The right one will feel right.</p></div><a href="#bikes" class="button button-light">Explore the bikes <span aria-hidden="true">↓</span></a><div class="closing-star" aria-hidden="true">✳</div></div>
+    </section>
+    <section class="bikes-section" id="bikes">
+      <div class="wrap">
+        <div class="section-kicker light-kicker"><span>03 / THE SHORTLIST</span><span class="kicker-line"></span><span>20 BIKES, LOTS OF CHARACTER</span></div>
+        <div class="bikes-heading"><div><h2>Meet the<br>contenders<span>.</span></h2><p>Different bikes, different kinds of happy. Find the one that feels like you.</p></div><div class="heading-aside"><span>CURATED FOR</span><strong>Singapore<br>streets ↗</strong></div></div>
+        <div class="filters" aria-label="Filter motorcycles">
+          <div class="filter-group"><span class="filter-label">LICENCE</span><div class="filter-buttons" id="class-filters" role="group" aria-label="Filter by licence"><button class="filter-chip active" type="button" data-class="all" aria-pressed="true">All bikes</button><button class="filter-chip" type="button" data-class="2B" aria-pressed="false">Class 2B</button><button class="filter-chip" type="button" data-class="2A" aria-pressed="false">Class 2A</button></div></div>
+          <div class="select-group"><label for="type-filter">BIKE TYPE</label><select id="type-filter"><option value="all">All types</option><option>Sport</option><option>Street</option><option>Scooter</option><option>Underbone</option><option>Retro</option></select></div>
+          <div class="select-group"><label for="brand-filter">BRAND</label><select id="brand-filter"><option value="all">All brands</option><option>Honda</option><option>KTM</option><option>Kawasaki</option><option>Royal Enfield</option><option>Triumph</option><option>Yamaha</option></select></div>
+        </div>
+        <div class="list-meta"><span id="results-count" aria-live="polite"></span><span>20 RIDES · ONE ROAD AHEAD ↗</span></div>
+        <div class="table-head" aria-hidden="true"><span>THE BIKE</span><span>MODEL / SPECS</span><span>THE RIDER'S TAKE</span><span>STYLE</span></div>
+        <div id="bike-list" class="bike-list"></div>
+        <div id="empty-state" class="empty-state" hidden><span>NO MATCHES THIS TIME</span><h3>Let's take another turn.</h3><p>Try a different licence, type or brand.</p><button id="reset-filters" type="button">Reset filters ↗</button></div>
+        <noscript><p class="noscript">Please enable JavaScript to see and filter the bike shortlist.</p></noscript>
+        <p class="list-disclaimer">A curated starting point, not a complete list or live stock check. Photos show representative model years and may differ from Singapore specifications. Confirm the exact model, capacity and availability with the seller.</p>
+      </div>
+    </section>
+
+    <section class="sources wrap" id="sources"><div><div class="section-kicker"><span>THE FINE PRINT</span><span class="kicker-line"></span></div><h2>Sources &amp; photo credits<span class="orange">.</span></h2><p>Researched December 2026. Specifications, local stock and licence-centre requirements can change; verify before making a decision.</p><div class="source-links"><a href="https://www.police.gov.sg/Knowledge-Hub/Traffic/Traffic-Matters/Singapore-Driving-Licence" target="_blank" rel="noopener noreferrer">Singapore Police Force ↗</a><a href="https://info.bbdc.sg/course/class-2a-riding-course/" target="_blank" rel="noopener noreferrer">BBDC Class 2A ↗</a><a href="https://sgbikemart.com.sg/listing/newbikes/listing/" target="_blank" rel="noopener noreferrer">SG BikeMart listings ↗</a><a href="https://yamahamotorsg.com/product/nmax-155-a-ecvt/" target="_blank" rel="noopener noreferrer">Yamaha NMAX Singapore ↗</a><a href="https://www.nngroup.com/articles/table-of-contents/" target="_blank" rel="noopener noreferrer">Navigation research ↗</a><a href="https://baymard.com/research/ecommerce-product-lists" target="_blank" rel="noopener noreferrer">Filter research ↗</a></div><details><summary>View image credits and licences</summary><p>Photos are resized from their originals. Model years and markets shown may differ from local bikes. Images are provided under Creative Commons licences; follow each link for the original.</p><ul id="photo-credits"></ul></details></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="footer-logo" href="#top">THE NEXT RIDE<span>.</span></a><p>A little guide for wherever you're headed.<br>Made for riders, not robots.</p><a href="#top">BACK TO TOP ↑</a></div></footer>
+</body>
+</html>
