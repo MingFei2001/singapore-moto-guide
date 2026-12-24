@@ -1,0 +1,35 @@
+name: Bike suggestion or correction
+description: Suggest a motorcycle or update information in the guide
+labels: ["enhancement"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Make, model and model year
+      placeholder: "Example: Yamaha YZF-R3, 2024"
+    validations:
+      required: true
+  - type: dropdown
+    id: licence
+    attributes:
+      label: Singapore licence class
+      options:
+        - Class 2B
+        - Class 2A
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Suggestion or correction
+      description: Include the engine capacity, relevant variant and local availability if known.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Link to official specifications and Singapore availability where possible.
+    validations:
+      required: true
