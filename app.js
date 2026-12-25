@@ -22,14 +22,14 @@ const bikes = [
   },
   {
     brand: "Honda", model: "ADV160", licence: "2B", cc: "157 cc", type: "Scooter",
-    image: "adv160.png", photo: "2022 Honda ADV160.png", author: "Chanokchon",
+    image: "adv160.jpg", photo: "2022 Honda ADV160.png", author: "Chanokchon",
     source: "https://commons.wikimedia.org/wiki/File:2022_Honda_ADV160.png", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "A practical automatic scooter dressed for adventure. The upright position and storage are handy in town.",
     best: "Commutes with a dash of adventure style.", link: "https://www.boonsiewhonda.com.sg/Models/adv-160"
   },
   {
     brand: "Honda", model: "Wave 125i", licence: "2B", cc: "125 cc", type: "Underbone",
-    image: "wave.png", photo: "2021 Honda Wave 125i (Alloy).png", author: "Chanokchon",
+    image: "wave.jpg", photo: "2021 Honda Wave 125i (Alloy).png", author: "Chanokchon",
     source: "https://commons.wikimedia.org/wiki/File:2021_Honda_Wave_125i_(Alloy).png", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "Simple, light and refreshingly fuss-free. If you love the Sniper's underbone shape, this feels familiar.",
     best: "Keeping the daily ride simple.", link: "https://sgbikemart.com.sg/motorcycles/Honda/honda-wave125i/"
@@ -71,7 +71,7 @@ const bikes = [
   },
   {
     brand: "Yamaha", model: "Sniper T150", licence: "2B", cc: "150 cc", type: "Underbone",
-    image: "sniper.jpg", photo: "Yamaha Jupiter MX King 150 - Jakarta Fair 2016 - June 21 2016.jpg", author: "Wilzz99",
+    image: "sniper.jpg", imageAlt: "Yamaha Jupiter MX King 150, an Indonesian-market relative of the Sniper T150", photoNote: "Photo: related Yamaha MX King 150", photo: "Yamaha Jupiter MX King 150 - Jakarta Fair 2016 - June 21 2016.jpg", author: "Wilzz99",
     source: "https://commons.wikimedia.org/wiki/File:Yamaha_Jupiter_MX_King_150_-_Jakarta_Fair_2016_-_June_21_2016.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "The familiar starting point: a sporty manual underbone that's easy to live with. The photo shows its Indonesian-market sibling.",
     best: "Everyday riding with a bit of character.", link: "https://www.hlcorp.com.sg/motorcycles/products_overview.asp?cat=3&id=147"
@@ -88,30 +88,33 @@ const bikes = [
     image: "gsxr150.jpg", photo: "2022 Suzuki GSX-R150 Mandalika Limited Edition.jpg", author: "Haysnawri10",
     source: "https://commons.wikimedia.org/wiki/File:2022_Suzuki_GSX-R150_Mandalika_Limited_Edition.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "A light, sharp-looking small sport bike and a different flavour from the R15. Check used examples carefully for modifications and servicing.",
-    best: "Sport-bike looks in a manageable package.", link: "https://sgbikemart.com.sg/listing/usedbike/model/suzuki-gsx-r150/"
+    best: "Sport-bike looks in a manageable package.", link: "https://sgbikemart.com.sg/motorcycles/Suzuki/Suzuki%20GSX-R150/"
   },
   {
     brand: "Honda", model: "CB150R ExMotion", licence: "2B", cc: "149 cc", type: "Retro",
     image: "cb150r.jpg", photo: "2023 Honda CB150R ABS.jpg", author: "Chanokchon",
     source: "https://commons.wikimedia.org/wiki/File:2023_Honda_CB150R_ABS.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "A compact roadster with retro-inspired styling. Local availability can be limited; confirm the exact year and variant.",
-    best: "An upright ride with a little old-school style.", link: "https://sgbikemart.com.sg/listing/newbikes/listing/model/honda-cb150r-exmotion/"
+    best: "An upright ride with a little old-school style.", link: "https://sgbikemart.com.sg/motorcycles/honda/cb150r-exmotion/"
   },
   {
     brand: "Honda", model: "RS150R", licence: "2B", cc: "149 cc", type: "Underbone",
-    image: "rs150r.jpg", photo: "2018 Honda Supra GTR 150 (20191219).jpg", author: "オーバードライブ83",
+    image: "rs150r.jpg", imageAlt: "Honda Supra GTR 150, an Indonesian-market relative of the RS150R", photoNote: "Photo: related Honda Supra GTR 150", photo: "2018 Honda Supra GTR 150 (20191219).jpg", author: "オーバードライブ83",
     source: "https://commons.wikimedia.org/wiki/File:2018_Honda_Supra_GTR_150_(20191219).jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "Honda's sporty manual underbone is a natural alternative to the Sniper. The photo shows a related Indonesian-market Supra GTR.",
     best: "A familiar underbone feel with a different badge.", link: "https://sgbikemart.com.sg/listing/usedbike/model/honda-rs150r/"
   },
   {
     brand: "Yamaha", model: "Sniper T155 ABS", licence: "2B", cc: "155 cc", type: "Underbone",
+    image: "sniper.jpg", imageAlt: "Yamaha MX King 150, an earlier related model, not the Sniper T155", photoNote: "Photo: earlier related MX King 150",
+    photo: "Yamaha Jupiter MX King 150 - Jakarta Fair 2016 - June 21 2016.jpg", author: "Wilzz99",
+    source: "https://commons.wikimedia.org/wiki/File:Yamaha_Jupiter_MX_King_150_-_Jakarta_Fair_2016_-_June_21_2016.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "The newer Sniper gives you a familiar sporty underbone with a fresh look and ABS. A natural comparison if you like your T150.",
     best: "Staying in the Sniper family.", link: "https://yamahamotorsg.com/product/sniper-t155-abs/"
   },
   {
     brand: "Yamaha", model: "T135 Spark", licence: "2B", cc: "135 cc", type: "Underbone",
-    image: "yamaha-spark135.jpg", imageAlt: "Yamaha 135LC, a Malaysian-market relative of the T135 Spark",
+    image: "yamaha-spark135.jpg", imageAlt: "Yamaha 135LC, a Malaysian-market relative of the T135 Spark", photoNote: "Photo: related Yamaha 135LC",
     photo: "Yamaha 135LC parked near Masjid Sultan - Singapore.jpg", author: "Firzafp",
     source: "https://commons.wikimedia.org/wiki/File:Yamaha_135LC_parked_near_Masjid_Sultan_-_Singapore.jpg", licenceUrl: "https://creativecommons.org/licenses/by/4.0/", licenceName: "CC BY 4.0",
     description: "A familiar older underbone with plenty of character. Check used bikes for modifications, maintenance and COE. Photo: related Malaysian-market 135LC.",
@@ -149,7 +152,7 @@ const bikes = [
     image: "honda-adv150.jpg", photo: "2019 Honda ADV150 (20190722).jpg", author: "オーバードライブ83",
     source: "https://commons.wikimedia.org/wiki/File:2019_Honda_ADV150_(20190722).jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "The earlier ADV scooter brings upright comfort and adventure-inspired looks. Compare used examples with the newer ADV160.",
-    best: "A practical scooter with a rugged look.", link: "https://sgbikemart.com.sg/listing/usedbike/model/honda-adv-150/"
+    best: "A practical scooter with a rugged look.", link: "https://bikecentral.sg/bike_listing/honda-adv-150/"
   },
   {
     brand: "SYM", model: "DRGBT 160", licence: "2B", cc: "158 cc", type: "Scooter",
@@ -171,7 +174,7 @@ const bikes = [
   },
   {
     brand: "Vespa", model: "Primavera 150", licence: "2B", cc: "155 cc", type: "Scooter",
-    image: "vespa-primavera.jpg", imageAlt: "Vespa Primavera; photo capacity and market unspecified",
+    image: "vespa-primavera.jpg", imageAlt: "Vespa Primavera; photo capacity and market unspecified", photoNote: "Photo: Primavera, capacity unspecified",
     photo: "08-2024 Vespa Primavera Alter-Markt Potsdam.jpg", author: "Wikisympathisant",
     source: "https://commons.wikimedia.org/wiki/File:08-2024_Vespa_Primavera_Alter-Markt_Potsdam.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "A stylish automatic with a classic scooter shape. Photo shows a Primavera of unspecified capacity; check the exact local variant.",
@@ -179,7 +182,7 @@ const bikes = [
   },
   {
     brand: "Vespa", model: "Sprint 150 ABS", licence: "2B", cc: "155 cc", type: "Scooter",
-    image: "vespa-sprint.jpg", imageAlt: "Vespa Sprint S 125, a related-capacity version of the Sprint 150",
+    image: "vespa-sprint.jpg", imageAlt: "Vespa Sprint S 125, a related-capacity version of the Sprint 150", photoNote: "Photo: related Sprint S 125",
     photo: "Vespa Sprint S 125 i-get 2026.jpg", author: "MotorideSA",
     source: "https://commons.wikimedia.org/wiki/File:Vespa_Sprint_S_125_i-get_2026.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "The sporty-looking Vespa option, with automatic convenience and a square headlight. Photo shows the related Sprint S 125.",
@@ -190,7 +193,7 @@ const bikes = [
     image: "r3.jpg", photo: "2015 Yamaha YZF-R3 right.JPG", author: "Dennis Bratland",
     source: "https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R3_right.JPG", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "A natural next chapter for Yamaha sport-bike fans. A smoother, bigger-feeling ride without going overboard.",
-    best: "Your first proper sport-bike upgrade.", link: "https://sgbikemart.com.sg/listing/usedbike/model/yamaha-yzf-r3/"
+    best: "Your first proper sport-bike upgrade.", link: "https://sgbikemart.com.sg/motorcycles/yamaha/yzf-r3/"
   },
   {
     brand: "Kawasaki", model: "Ninja 400", licence: "2A", cc: "399 cc", type: "Sport",
@@ -249,10 +252,10 @@ const bikes = [
     best: "A street bike for commuting and weekend rides.", link: "https://sgbikemart.com.sg/motorcycles/kawasaki/z400/"
   },
   {
-    brand: "Royal Enfield", model: "Classic 350", licence: "2A", cc: "349 cc", type: "Retro",
+    brand: "Royal Enfield", model: "Classic 350 (349 cc)", licence: "2A", cc: "349 cc", type: "Retro",
     image: "classic.jpg", photo: "2022Classic350.jpg", author: "Billyinthedarbies",
     source: "https://commons.wikimedia.org/wiki/File:2022Classic350.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
-    description: "A relaxed roadster with old-school looks and a wonderfully unhurried vibe. Check the year, as older versions differ.",
+    description: "A relaxed roadster with old-school looks and a wonderfully unhurried vibe. This is the newer 349 cc version; earlier Classics can be 346 cc.",
     best: "Taking the scenic way home.", link: "https://sgbikemart.com.sg/listing/usedbike/model/royal-enfield-classic-350/"
   },
   {
@@ -299,6 +302,9 @@ const bikes = [
   },
   {
     brand: "Honda", model: "NX400", licence: "2A", cc: "399 cc", type: "Adventure",
+    image: "cb400x.jpg", imageAlt: "2013 Honda 400X, an earlier related model, not the NX400", photoNote: "Photo: earlier related Honda 400X",
+    photo: "HONDA 400X 2013.jpg", author: "ウェルワィ",
+    source: "https://commons.wikimedia.org/wiki/File:HONDA_400X_2013.jpg", licenceUrl: "https://creativecommons.org/licenses/by/3.0/", licenceName: "CC BY 3.0",
     description: "An upright adventure-styled all-rounder for commuting and trips. Compare it with the older CB400X and check seat height in person.",
     best: "A comfortable do-it-all upgrade.", link: "https://www.boonsiewhonda.com.sg/Models/NX400"
   },
@@ -316,6 +322,9 @@ const bikes = [
   },
   {
     brand: "Honda", model: "CBR400R (twin)", licence: "2A", cc: "399 cc", type: "Sport",
+    image: "honda-cbr400r-2013.jpg", imageAlt: "2013 Honda CBR400R on display in Japan",
+    photo: "Cbr400r2014.jpg", author: "ウェルワィ",
+    source: "https://commons.wikimedia.org/wiki/File:Cbr400r2014.jpg", licenceUrl: "https://creativecommons.org/licenses/by/3.0/", licenceName: "CC BY 3.0",
     description: "A used parallel-twin sport bike with a relatively practical side. Check the generation carefully: older four-cylinder CBR400 models also exist.",
     best: "Sport-bike looks for everyday roads.", link: "https://sgbikemart.com.sg/listing/usedbike/model/honda-cbr400r/"
   },
@@ -328,6 +337,9 @@ const bikes = [
   },
   {
     brand: "Vespa", model: "GTS 300 Super Tech", licence: "2A", cc: "278 cc", type: "Scooter",
+    image: "vespa-gts300-hpe.jpg", imageAlt: "Vespa GTS 300 HPE, a related variant, not necessarily the Super Tech", photoNote: "Photo: related Vespa GTS 300 HPE",
+    photo: "Vespa GTS 300 HPE.jpg", author: "Corvettec6r",
+    source: "https://commons.wikimedia.org/wiki/File:Vespa_GTS_300_HPE.jpg", licenceUrl: "https://creativecommons.org/licenses/by/4.0/", licenceName: "CC BY 4.0",
     description: "A larger Vespa that mixes classic scooter styling with a more substantial ride. Compare its size and storage with other maxi scooters.",
     best: "A stylish step up from a 2B scooter.", link: "https://sgbikemart.com.sg/motorcycles/vespa/gts-300-super-tech/"
   },
@@ -350,12 +362,15 @@ const bikes = [
   },
   {
     brand: "KTM", model: "390 Adventure (373 cc)", licence: "2A", cc: "373 cc", type: "Adventure",
+    image: "ktm-390-adventure-r.jpg", imageAlt: "Newer KTM 390 Adventure R, not the earlier 373 cc Adventure", photoNote: "Photo: newer 390 Adventure R",
+    photo: "KTM 390 Adventure R.jpg", author: "802xr",
+    source: "https://commons.wikimedia.org/wiki/File:KTM_390_Adventure_R.jpg", licenceUrl: "https://creativecommons.org/licenses/by/4.0/", licenceName: "CC BY 4.0",
     description: "An upright, travel-minded KTM for commuting and weekend escapes. This is the older 373 cc version; check the year and seat height.",
     best: "A lively ride with touring potential.", link: "https://sgbikemart.com.sg/motorcycles/KTM/ktm-390-adventure/"
   },
   {
     brand: "Suzuki", model: "Burgman 400 ABS", licence: "2A", cc: "400 cc", type: "Scooter",
-    image: "suzuki-burgman400.jpg", imageAlt: "Older Suzuki Burgman 400; ABS specification not established",
+    image: "suzuki-burgman400.jpg", imageAlt: "Older Suzuki Burgman 400; ABS specification not established", photoNote: "Photo: older Burgman 400, ABS unknown",
     photo: "Suzuki Burgman 400.JPG", author: "Gunnar Richter (Namenlos.net)",
     source: "https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_400.JPG", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/", licenceName: "CC BY-SA 3.0",
     description: "A large automatic scooter for comfort and weather protection. Used choice can be limited; confirm registered capacity. Photo shows an older Burgman 400.",
@@ -391,6 +406,9 @@ const bikes = [
   },
   {
     brand: "CFMOTO", model: "150SC", licence: "2B", cc: "149 cc", type: "Scooter",
+    image: "cfmoto-150sc-f.jpg", imageAlt: "CFMOTO 150SC-F, a related scooter, not the 150SC", photoNote: "Photo: related CFMOTO 150SC-F",
+    photo: "CFMoto 150SC-F.jpg", author: "MotorideSA",
+    source: "https://commons.wikimedia.org/wiki/File:CFMoto_150SC-F.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "A city scooter with a sharp modern look. Compare the actual local specification and dealer support with familiar alternatives.",
     best: "Easy automatic commuting.", link: "https://sgbikemart.com.sg/motorcycles/cfmoto/150sc/"
   },
@@ -406,6 +424,9 @@ const bikes = [
   },
   {
     brand: "Bajaj", model: "Pulsar NS200", licence: "2B", cc: "200 cc", type: "Street",
+    image: "bajaj-pulsar-ns200.jpg", imageAlt: "Bajaj Pulsar 200 NS photographed in India",
+    photo: "Bajaj Pulsar 200 NS.jpg", author: "25 Cents FC",
+    source: "https://commons.wikimedia.org/wiki/File:Bajaj_Pulsar_200_NS.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/", licenceName: "CC BY-SA 3.0",
     description: "An upright street bike and an alternative used commuter. Check the exact bike's servicing history and parts support.",
     best: "A practical manual street bike.", link: "https://sgbikemart.com.sg/listing/newbikes/model/bajaj-pulsar-ns200/"
   },
@@ -435,7 +456,7 @@ const bikes = [
   },
   {
     brand: "Zontes", model: "368E", licence: "2A", cc: "368 cc", type: "Scooter",
-    image: "zontes-368e.jpg", imageAlt: "2026 Zontes 368E ETC, an overseas variant",
+    image: "zontes-368e.jpg", imageAlt: "2026 Zontes 368E ETC, an overseas variant", photoNote: "Photo: overseas 368E ETC",
     photo: "2026 Zontes 368E ETC.jpg", author: "Chanokchon",
     source: "https://commons.wikimedia.org/wiki/File:2026_Zontes_368E_ETC.jpg", licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/", licenceName: "CC BY-SA 4.0",
     description: "A feature-minded 368 scooter for everyday comfort. The photo shows an overseas ETC variant; check local equipment.",
@@ -479,7 +500,7 @@ function renderBikes() {
   );
   list.innerHTML = visible.map(bike => `
     <article class="bike-row">
-      <div class="bike-photo"><img src="assets/${bike.image || "photo-placeholder.svg"}" alt="${bike.image ? (bike.imageAlt || `${bike.brand} ${bike.model} motorcycle`) : `Photo unavailable for ${bike.brand} ${bike.model}`}" loading="lazy"></div>
+      <div class="bike-photo"><img src="assets/${bike.image || "photo-placeholder.svg"}" alt="${bike.image ? (bike.imageAlt || `${bike.brand} ${bike.model} motorcycle`) : `Photo unavailable for ${bike.brand} ${bike.model}`}" loading="lazy">${bike.photoNote ? `<span class="photo-note">${bike.photoNote}</span>` : ""}</div>
       <div class="bike-info"><span class="bike-number">CLASS ${bike.licence} / ${bike.brand.toUpperCase()}</span><h3>${bike.model}</h3><span class="bike-spec">${bike.cc} &nbsp;·&nbsp; ${bike.brand}</span></div>
       <div class="bike-description"><p>${bike.description}</p><strong>Good for:</strong> ${bike.best}</div>
       <div class="bike-category"><span class="style-pill">${bike.type} ↗</span><a href="${bike.link}" target="_blank" rel="noopener noreferrer" aria-label="Explore ${bike.brand} ${bike.model} sources (opens in a new tab)">Explore ↗</a></div>

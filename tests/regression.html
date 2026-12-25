@@ -55,7 +55,13 @@ frame.onload = async () => {
       const section = markdown.split(`## Class ${bike.licence}`)[1].split("## ")[0];
       const row = section.split("\n").find(line => line.includes(`(${bike.link})`));
       return row && row.includes(`assets/${bike.image || "photo-placeholder.svg"}`) &&
-        row.includes(`| ${bike.brand} [`) && row.includes(`| ${bike.type} | ${bike.cc} |`);
+        row.includes(`| ${bike.brand} [`) && row.includes(`| ${bike.type} | ${bike.cc} |`) &&
+        (!bike.photoNote || row.includes(bike.photoNote));
+    });
+    checks.relatedPhotoLabels = bikes.every((bike, index) => {
+      const note = rows()[index].querySelector(".photo-note");
+      return bike.photoNote ? note && note.textContent === bike.photoNote &&
+        rows()[index].querySelector("img").alt === bike.imageAlt : !note;
     });
     const cub = bikes.find(bike => bike.model === "Super Cub C70");
     checks.olderBikeNotice = cub && /2028/.test(cub.description) &&
@@ -98,6 +104,7 @@ frame.onload = async () => {
 
     checks.responsive = true;
     checks.navigationVisible = true;
+    checks.mobileNavigationReadable = true;
     checks.headerLinksVisible = true;
     for (const width of [320, 390, 768, 1024, 1440]) {
       frame.style.width = `${width}px`;
@@ -109,6 +116,13 @@ frame.onload = async () => {
         return rect.left >= 0 && rect.right <= w.innerWidth && rect.width > 0 &&
           (width > 900 || label.scrollWidth <= link.clientWidth + 1);
       });
+      if (width <= 600) {
+        checks.mobileNavigationReadable &&= [...d.querySelectorAll(".page-nav a")].every(link => {
+          const label = link.querySelector(".page-nav-label");
+          return link.getBoundingClientRect().height >= 44 &&
+            parseFloat(w.getComputedStyle(label).fontSize) >= 11;
+        });
+      }
       checks.headerLinksVisible &&= [...d.querySelectorAll(".site-header .social-links a")].every(link => {
         const rect = link.getBoundingClientRect();
         return rect.left >= 0 && rect.right <= w.innerWidth && rect.width >= 38 && rect.height >= 40;

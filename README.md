@@ -4,7 +4,9 @@
 
 From a familiar underbone to a first bigger bike, The Next Ride makes exploring your options feel less like reading a spec sheet and more like talking bikes with a friend.
 
-> **Work in progress:** The shortlist currently features 71 motorcycles and is not an exhaustive catalogue. GitHub Pages has not been enabled yet.
+> **Work in progress:** The shortlist currently features 71 motorcycles and is not an exhaustive catalogue.
+
+**[Visit the guide](https://mingfei2001.github.io/singapore-moto-guide/)** — published with GitHub Pages.
 
 **[Explore the motorcycle shortlist](BIKES.md)** — browse the same Class 2B and 2A bikes directly on GitHub.
 
@@ -47,7 +49,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose a bike or contribute a
 
 ## Sources and image credits
 
-The site links to the Singapore Police Force, BBDC and other references in its **Sources & photo credits** section. Motorcycle photos are resized from their originals; attribution, original links and licence details are listed there and in the bike records in `app.js`. Check each image's individual terms before reuse.
+The site links to the Singapore Police Force, BBDC and other references in its **Sources & photo credits** section. Motorcycle photos are resized and may be compressed or converted from their originals; attribution, original links and licence details are listed there and in the bike records in `app.js`. Check each image's individual terms before reuse.
 
 The GitHub icon is from [Simple Icons](https://simpleicons.org/), released under [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). Brand names and logos remain the property of their respective owners.
 
